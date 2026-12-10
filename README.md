@@ -1,12 +1,11 @@
-# 破甲一键通
+# 破甲一键通 v8.6
 
 **一句话：把你电脑上那几个 AI 客户端「自己改不到的内置提示词」，换成你自己写的那份 —— 双击 exe、点一个按钮的事。**
 
 支持 **DSH / WorkBuddy / ZCode / Codex / Cursor / Claude Code / Gemini CLI / Qwen Code / iFlow / Trae / CodeBuddy / OpenCode / Windsurf / Cline / Copilot CLI** 十五个客户端，一个工具全管，口径完全一致。
 **图形界面（原生窗口）+ 单文件 exe**：不装 Python、不敲命令、不进浏览器；
-仓库只发成品 exe（Release 附件），源码不再随仓库分发。
+源码照样全公开 —— 核心与界面是两个纯 Python 文件，CI 每次提交自动扫描。
 
-[![Stars](https://img.shields.io/github/stars/z91772524-ai/pojia-next?style=flat-square&logo=github&label=Stars&color=ea580c)](https://github.com/z91772524-ai/pojia-next/stargazers)
 [![Release](https://img.shields.io/github/v/release/z91772524-ai/pojia-next?label=release&color=2ea043)](https://github.com/z91772524-ai/pojia-next/releases)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![Python](https://img.shields.io/badge/python-3.8%2B-blue)](https://www.python.org/downloads/)
@@ -851,20 +850,6 @@ Python 运行时和脚本一起打包成**一个 exe**，双击就跑。exe 放�
 
 ---
 
-## ⭐ 星标趋势
-
-[![Stars](https://img.shields.io/github/stars/z91772524-ai/pojia-next?style=for-the-badge&logo=github&logoColor=white&label=Stars&color=ea580c)](https://github.com/z91772524-ai/pojia-next/stargazers)
-[![Forks](https://img.shields.io/github/forks/z91772524-ai/pojia-next?style=for-the-badge&logo=github&logoColor=white&label=Forks&color=1e293b)](https://github.com/z91772524-ai/pojia-next/forks)
-
-<a href="https://star-history.com/#z91772524-ai/pojia-next&Date">
-  <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=z91772524-ai/pojia-next&type=Date" width="760">
-</a>
-
-<sub>曲线由 [star-history.com](https://star-history.com) 实时生成 —— star 每涨一个，图上跟着动，不用手动改。
-需要拿去群里 / 站外发的静态大图（带总数、天数和 forks 统计）见 [`docs/star-history.png`](docs/star-history.png)。</sub>
-
----
-
 ## 交流 & 支持
 
 - **QQ 交流群：`1121243020`** —— 使用问题、更新通知、新版本都发在群里，有问题直接来问
@@ -886,4 +871,3 @@ Python 运行时和脚本一起打包成**一个 exe**，双击就跑。exe 放�
 ---
 
 *仅供本地自用与学习研究。把 exe 直接发给朋友就能用 —— 对方什么都不用装。完全免费，别花钱买。*
-
